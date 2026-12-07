@@ -1,14 +1,33 @@
-# Test run log / Журнал тестирования
+# Kenshi — Stealth Test Summary
 
-## KS-STEALTH-001 — Baseline stealth / Исходное состояние скрытности
+## 1. Overview
 
-**Status / Статус** — NOT RUN
+- **Status**: IN PROGRESS
+- **Start date**: 2026-12-07
+- **End date**: TBD
+- **Environment**: [README](../README.md)
 
-- Planned test save / Планируемое тестовое сохранение — `QA_Stealth_Baseline`
-- Confirm before the run / Подтвердить перед прогоном — game version and active mods, backup, character race, Stealth level, equipment, carried weight, injuries / версия игры и активные моды, резервная копия, раса, уровень Stealth, экипировка, вес и травмы.
-- Record the setup / Записать условия — location, NPC type and faction, starting positions and NPC facing, time of day and weather / локация, тип и фракция NPC, исходные позиции и направление взгляда NPC, время суток и погода.
+## 2. Test execution summary
 
-| Attempt / Попытка | Condition / Условие | Stealth indicator / Индикатор | NPC response / Реакция NPC | Validity and notes / Валидность и примечания | Evidence / Материалы |
-|---|---|---|---|---|---|
+| Status | Count |
+|:---|---:|
+| Total test cases | 11 |
+| NOT RUN | 10 |
+| IN PROGRESS | 1 |
+| COMPLETED | 1 |
+| PASS | 0 |
+| FAIL | 0 |
+| BLOCKED | 0 |
+| INCONCLUSIVE | 0 |
 
-Record stationary and moving observations on separate rows. / Записывайте наблюдения в покое и в движении отдельными строками.
+## 3. Test results
+
+| Test ID | Status | Key findings |
+|---|---|---|
+| [KS-STEALTH-001](KS-STEALTH-001.md) | COMPLETED | Baseline conditions recorded. Blue stealth indicator. No visible NPC reaction. |
+
+## 4. Key findings
+
+## 5. Defects found
+
+## 6. Limitations

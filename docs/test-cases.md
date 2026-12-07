@@ -10,11 +10,11 @@
 
 ## Case register
 
-For each test case, repeat each condition at least five times during the first exploratory tests. Add a row per attempt in the [run log](../../test-results/test-summary.md). Use the [test plan](test-plan.md) for trial validity and status definitions. Do not combine results from different game versions or mod setups.
+For each test case, repeat each condition at least five times during the first exploratory tests. Add a row per attempt in the [run log](../test-results/test-summary.md). Use the [test plan](test-plan.md) for trial validity and status definitions. Do not combine results from different game versions or mod setups.
 
 | Test Case ID | Title | Priority | Type | Status |
 |---|---|---:|---|---|
-| KS-STEALTH-001 | Record baseline stealth state | P1 | Baseline / exploratory | NOT RUN |
+| KS-STEALTH-001 | Record baseline stealth state | P1 | Baseline / exploratory | COMPLETED |
 | KS-STEALTH-002 | Observe stealth eye indicator states | P1 | UI / functional | NOT RUN |
 | KS-STEALTH-003 | Observe effect of distance on visual detection | P1 | Functional / exploratory | NOT RUN |
 | KS-STEALTH-004 | Compare visual detection at different Stealth levels | P1 | Functional / comparative | NOT RUN |
@@ -32,7 +32,7 @@ For each test case, repeat each condition at least five times during the first e
 
 **Priority:** P1  
 **Type:** Baseline / exploratory  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -374,11 +374,11 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 ## Реестр тест-кейсов
 
-Для каждого тест-кейса повторяйте каждое условие не менее пяти раз на этапе первоначального исследовательского тестирования. Добавляйте отдельную строку для каждой попытки в [журнал выполнения](../../test-results/test-summary.md). Правила учёта попыток и определения статусов приведены в [тест-плане](test-plan.md). Не объединяйте результаты, полученные на разных версиях игры или с разными наборами модификаций.
+На этапе первоначального исследовательского тестирования выполнить не менее пяти попыток для каждого условия тест-кейса. Результат каждой попытки записать отдельной строкой в [журнале выполнения](../test-results/test-summary.md). Правила учёта попыток и определения статусов приведены в [тест-плане](test-plan.md). Не объединять результаты, полученные на разных версиях игры или с разными наборами модификаций.
 
 | ID тест-кейса | Название | Приоритет | Тип | Статус |
 |---|---|---:|---|---|
-| KS-STEALTH-001 | Фиксация исходного состояния скрытности | P1 | Базовое / исследовательское | NOT RUN |
+| KS-STEALTH-001 | Фиксация исходного состояния скрытности | P1 | Базовое / исследовательское | COMPLETED |
 | KS-STEALTH-002 | Исследование состояний индикатора скрытности | P1 | UI / функциональное | NOT RUN |
 | KS-STEALTH-003 | Исследование влияния расстояния на визуальное обнаружение | P1 | Функциональное / исследовательское | NOT RUN |
 | KS-STEALTH-004 | Сравнение визуального обнаружения при разных уровнях навыка скрытности | P1 | Функциональное / сравнительное | NOT RUN |
@@ -396,7 +396,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Базовое / исследовательское  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 
