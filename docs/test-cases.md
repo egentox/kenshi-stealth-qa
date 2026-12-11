@@ -65,7 +65,7 @@ Save ID, all environment details, UI state, NPC response, screenshots/video and 
 
 **Priority:** P1  
 **Type:** UI / functional  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -379,7 +379,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 | ID тест-кейса | Название | Приоритет | Тип | Статус |
 |---|---|---:|---|---|
 | KS-STEALTH-001 | Фиксация исходного состояния скрытности | P1 | Базовое / исследовательское | COMPLETED |
-| KS-STEALTH-002 | Исследование состояний индикатора скрытности | P1 | UI / функциональное | NOT RUN |
+| KS-STEALTH-002 | Исследование состояний индикатора скрытности | P1 | UI / функциональное | IN PROGRESS |
 | KS-STEALTH-003 | Исследование влияния расстояния на визуальное обнаружение | P1 | Функциональное / исследовательское | NOT RUN |
 | KS-STEALTH-004 | Сравнение визуального обнаружения при разных уровнях навыка скрытности | P1 | Функциональное / сравнительное | NOT RUN |
 | KS-STEALTH-005 | Исследование влияния освещения на визуальное обнаружение | P1 | Функциональное / сравнительное | NOT RUN |
@@ -429,7 +429,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** UI / функциональное  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 

@@ -1,9 +1,9 @@
-# KS-STEALTH-001 - Baseline stealth
+# KS-STEALTH-001 - Record baseline stealth state
 
 ## 1. Test execution
 
 - **Date**: 2026-12-07
-- **Status**: IN PROGRESS
+- **Status**: COMPLETED
 - **Save ID**: QA_Stealth_LVL_001
 - **Environment**: [README](../README.md)
 - **Test data**: [test-data.md](test-data.md)
@@ -30,7 +30,7 @@
 - **NPC behaviour**: Guarding the gate
 - **NPC facing direction**: Facing the player character
 - **Time of day**: 17:45
-- **Weather**: Clear
+- **Weather**: Dust storm
 - **Lighting**: Daylight
 - **Line of sight**: No visible obstacles
 - **Starting position**: [Start position](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_start_position.png)
@@ -52,6 +52,6 @@
 
 ## 7. Conclusion
 
-The baseline conditions were recorded successfully.
-The stealth indicator was blue, and no NPCs reacted to the player character.
-NPC reaction was observed.
+- The baseline conditions were recorded successfully.
+- The stealth indicator was blue, and no NPCs reacted to the player character.
+- NPC reaction was observed.

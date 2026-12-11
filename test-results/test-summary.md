@@ -25,6 +25,7 @@
 | Test ID | Status | Key findings |
 |---|---|---|
 | [KS-STEALTH-001](KS-STEALTH-001.md) | COMPLETED | Baseline conditions recorded. Blue stealth indicator. No visible NPC reaction. |
+| [KS-STEALTH-002](KS-STEALTH-002.md) | IN PROGRESS | Results isn't ready. |
 
 ## 4. Key findings
 
