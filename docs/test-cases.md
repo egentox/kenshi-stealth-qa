@@ -5,7 +5,7 @@
 # Test Cases — Kenshi Stealth Mechanics
 
 **Document version:** 0.1  
-**Status:** Draft — all cases are NOT RUN  
+**Status:** Execution complete within the current scope — 7 COMPLETED, 4 NOT RUN\
 **Related document:** [`test-plan.md`](test-plan.md)
 
 ## Case register
@@ -15,15 +15,15 @@ For each test case, repeat each condition at least five times during the first e
 | Test Case ID | Title | Priority | Type | Status |
 |---|---|---:|---|---|
 | KS-STEALTH-001 | Record baseline stealth state | P1 | Baseline / exploratory | COMPLETED |
-| KS-STEALTH-002 | Observe stealth eye indicator states | P1 | UI / functional | NOT RUN |
-| KS-STEALTH-003 | Observe effect of distance on visual detection | P1 | Functional / exploratory | NOT RUN |
-| KS-STEALTH-004 | Compare visual detection at different Stealth levels | P1 | Functional / comparative | NOT RUN |
-| KS-STEALTH-005 | Observe effect of lighting on visual detection | P1 | Functional / comparative | NOT RUN |
-| KS-STEALTH-006 | Observe effect of line of sight and obstacles | P1 | Functional / comparative | NOT RUN |
+| KS-STEALTH-002 | Observe stealth eye indicator states | P1 | UI / functional | COMPLETED |
+| KS-STEALTH-003 | Observe effect of distance on visual detection | P1 | Functional / exploratory | COMPLETED |
+| KS-STEALTH-004 | Compare visual detection at different Stealth levels | P1 | Functional / comparative | COMPLETED |
+| KS-STEALTH-005 | Observe effect of lighting on visual detection | P1 | Functional / comparative | COMPLETED |
+| KS-STEALTH-006 | Observe effect of line of sight and obstacles | P1 | Functional / comparative | COMPLETED |
 | KS-STEALTH-007 | Compare movement states while sneaking | P2 | Functional / comparative | NOT RUN |
 | KS-STEALTH-008 | Observe effect of equipment and carried weight | P2 | Functional / comparative | NOT RUN |
 | KS-STEALTH-009 | Observe effect of injuries on stealth | P2 | Functional / comparative | NOT RUN |
-| KS-STEALTH-010 | Test detection by sound outside direct line of sight | P1 | Exploratory / AI behaviour | NOT RUN |
+| KS-STEALTH-010 | Test detection by sound outside direct line of sight | P1 | Exploratory / AI behavior | COMPLETED |
 | KS-STEALTH-011 | Compare detection by sound in different weather / door conditions | P2 | Functional / comparative | NOT RUN |
 
 ---
@@ -84,11 +84,11 @@ Save ID, all environment details, UI state, NPC response, screenshots/video and 
 
 ### Expected result / observation target
 
-Record the order of indicator colours. Compare it with the reference: blue = unseen; yellow = in an NPC's line of sight but not yet seen; red = spotted. Check these meanings in the current build. Also record actual NPC behaviour.
+Record the order of indicator colors. Compare it with the reference: blue = unseen; yellow = in an NPC's line of sight but not yet seen; red = spotted. Check these meanings in the current build. Also record actual NPC behavior.
 
 ### Record
 
-Indicator colour/state, arrow direction, NPC behaviour, time between changes and evidence.
+Indicator color/state, arrow direction, NPC behavior, time between changes and evidence.
 
 ---
 
@@ -96,7 +96,7 @@ Indicator colour/state, arrow direction, NPC behaviour, time between changes and
 
 **Priority:** P1  
 **Type:** Functional / exploratory  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -107,7 +107,7 @@ Indicator colour/state, arrow direction, NPC behaviour, time between changes and
 ### Steps
 
 1. Position the player at the most distant repeatable test point with a clear line of sight to the NPC.
-2. Activate stealth mode and record the indicator and NPC behaviour.
+2. Activate stealth mode and record the indicator and NPC behavior.
 3. Move to the next fixed distance point.
 4. Repeat the observation at each point, approaching the NPC without changing other test variables.
 5. Repeat the sequence at least five times.
@@ -126,7 +126,7 @@ Distance/landmark, measurement method, indicator state, NPC facing, reaction, ti
 
 **Priority:** P1  
 **Type:** Functional / comparative  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -161,7 +161,7 @@ Displayed and effective skill if clear, save-copy ID, all controlled variables, 
 
 **Priority:** P1  
 **Type:** Functional / comparative  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -190,7 +190,7 @@ Time of day, local light conditions, light indicator, weather, eye indicator, NP
 
 **Priority:** P1  
 **Type:** Functional / comparative  
-**Status:** NOT RUN
+**Status:** COMPLETED
 
 ### Preconditions
 
@@ -208,7 +208,7 @@ Time of day, local light conditions, light indicator, weather, eye indicator, NP
 
 ### Expected result / observation target
 
-Check if the obstacle blocks visual detection and if the NPC still reacts. A reaction behind an obstacle does not automatically mean the NPC saw the player. Sound or AI behaviour may be the cause.
+Check if the obstacle blocks visual detection and if the NPC still reacts. A reaction behind an obstacle does not automatically mean the NPC saw the player. Sound or AI behavior may be the cause.
 
 ### Record
 
@@ -261,11 +261,11 @@ Movement command/state, whether stealth mode remained active, indicator, NPC res
 2. Record all worn items and carried weight.
 3. Change only the chosen equipment or weight variable.
 4. Repeat the same scenario.
-5. If testing armour and carried weight separately, run separate comparisons rather than changing both at the same time.
+5. If testing armor and carried weight separately, run separate comparisons rather than changing both at the same time.
 
 ### Expected result / observation target
 
-Check if the chosen equipment or weight changes stealth or detection. The community sources list weight and armour as factors. Test their effect in the current setup.
+Check if the chosen equipment or weight changes stealth or detection. The community sources list weight and armor as factors. Test their effect in the current setup.
 
 ### Record
 
@@ -306,8 +306,9 @@ Body part, injury severity, movement speed/state, equipment, indicator, NPC resp
 ## KS-STEALTH-010 — Test detection by sound outside direct line of sight
 
 **Priority:** P1  
-**Type:** Exploratory / AI behaviour  
-**Status:** NOT RUN
+**Type:** Exploratory / AI behavior\
+**Status:** COMPLETED\
+**Result:** INCONCLUSIVE
 
 ### Preconditions
 
@@ -322,15 +323,15 @@ Body part, injury severity, movement speed/state, equipment, indicator, NPC resp
 3. Repeat while walking with stealth mode active.
 4. Repeat while walking without stealth mode, if safe and comparable.
 5. If practical, repeat while running as a separate condition.
-6. Record any NPC turn, dialogue, alert, approach or other behaviour that follows the player action.
+6. Record any NPC turn, dialogue, alert, approach or other behavior that follows the player action.
 
 ### Expected result / observation target
 
-Check if NPCs react to player movement when they cannot see the player. Check if stealth mode or movement changes the result. Before linking a reaction to sound, check patrol timing and scripted behaviour as far as possible.
+Check if NPCs react to player movement when they cannot see the player. Check if stealth mode or movement changes the result. Before linking a reaction to sound, check patrol timing and scripted behavior as far as possible.
 
 ### Record
 
-Line-of-sight setup, player action, stealth toggle, distance, door state, weather, NPC behaviour before/after action and evidence.
+Line-of-sight setup, player action, stealth toggle, distance, door state, weather, NPC behavior before/after action and evidence.
 
 ---
 
@@ -369,7 +370,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 # Тест-кейсы — механика скрытности в Kenshi
 
 **Версия документа:** 0.1  
-**Статус:** Черновик — все тест-кейсы имеют статус NOT RUN  
+**Статус:** Тестирование в текущем объёме завершено — 7 COMPLETED, 4 NOT RUN\
 **Связанный документ:** [`test-plan.md`](test-plan.md)
 
 ## Реестр тест-кейсов
@@ -379,15 +380,15 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 | ID тест-кейса | Название | Приоритет | Тип | Статус |
 |---|---|---:|---|---|
 | KS-STEALTH-001 | Фиксация исходного состояния скрытности | P1 | Базовое / исследовательское | COMPLETED |
-| KS-STEALTH-002 | Исследование состояний индикатора скрытности | P1 | UI / функциональное | IN PROGRESS |
-| KS-STEALTH-003 | Исследование влияния расстояния на визуальное обнаружение | P1 | Функциональное / исследовательское | NOT RUN |
-| KS-STEALTH-004 | Сравнение визуального обнаружения при разных уровнях навыка скрытности | P1 | Функциональное / сравнительное | NOT RUN |
-| KS-STEALTH-005 | Исследование влияния освещения на визуальное обнаружение | P1 | Функциональное / сравнительное | NOT RUN |
-| KS-STEALTH-006 | Исследование влияния прямой видимости и препятствий | P1 | Функциональное / сравнительное | NOT RUN |
+| KS-STEALTH-002 | Исследование состояний индикатора скрытности | P1 | UI / функциональное | COMPLETED |
+| KS-STEALTH-003 | Исследование влияния расстояния на визуальное обнаружение | P1 | Функциональное / исследовательское | COMPLETED |
+| KS-STEALTH-004 | Сравнение визуального обнаружения при разных уровнях навыка скрытности | P1 | Функциональное / сравнительное | COMPLETED |
+| KS-STEALTH-005 | Исследование влияния освещения на визуальное обнаружение | P1 | Функциональное / сравнительное | COMPLETED |
+| KS-STEALTH-006 | Исследование влияния прямой видимости и препятствий | P1 | Функциональное / сравнительное | COMPLETED |
 | KS-STEALTH-007 | Сравнение состояний движения в режиме скрытности | P2 | Функциональное / сравнительное | NOT RUN |
 | KS-STEALTH-008 | Исследование влияния экипировки и переносимого веса | P2 | Функциональное / сравнительное | NOT RUN |
 | KS-STEALTH-009 | Исследование влияния травм на скрытность | P2 | Функциональное / сравнительное | NOT RUN |
-| KS-STEALTH-010 | Проверка обнаружения по звуку вне прямой видимости | P1 | Исследовательское / поведение ИИ | NOT RUN |
+| KS-STEALTH-010 | Проверка обнаружения по звуку вне прямой видимости | P1 | Исследовательское / поведение ИИ | COMPLETED |
 | KS-STEALTH-011 | Сравнение обнаружения по звуку при разных погодных условиях и состояниях дверей | P2 | Функциональное / сравнительное | NOT RUN |
 
 ---
@@ -466,7 +467,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Функциональное / исследовательское  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 
@@ -498,7 +499,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Функциональное / сравнительное  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 
@@ -545,7 +546,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Функциональное / сравнительное  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 
@@ -576,7 +577,7 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Функциональное / сравнительное  
-**Статус:** NOT RUN
+**Статус:** COMPLETED
 
 ### Предусловия
 
@@ -701,7 +702,8 @@ Weather, door state, player action, distance, line-of-sight check, NPC response 
 
 **Приоритет:** P1  
 **Тип:** Исследовательское / поведение ИИ  
-**Статус:** NOT RUN
+**Статус:** COMPLETED\
+**Результат:** INCONCLUSIVE
 
 ### Предусловия
 

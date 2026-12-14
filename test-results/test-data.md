@@ -11,14 +11,14 @@
 
 | **Save ID** | **Stealth Level** | **Verified** |
 |---|---|---|
-| QA_Stealth_1 | 1 | Yes |
-| QA_Stealth_25 | 25 | Yes |
-| QA_Stealth_50 | 50 | Yes |
-| QA_Stealth_75 | 75 | Yes |
-| QA_Stealth_100 | 100 | Yes |
+| QA_Stealth_LVL_001 | 1 | Yes |
+| QA_Stealth_LVL_025 | 25 | Yes |
+| QA_Stealth_LVL_050 | 50 | Yes |
+| QA_Stealth_LVL_075 | 75 | Yes |
+| QA_Stealth_LVL_100 | 100 | Yes |
 
-## Validation 
+## Validation
 
 All test saves were loaded and checked in the game.
-The stealth level match the intended values.
-No unitended chages were found in the saves.
+The Stealth levels matched the intended values.
+The save checks found no unintended changes.

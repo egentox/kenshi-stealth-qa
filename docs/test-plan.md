@@ -1,6 +1,6 @@
 # English
 
-**English** | [Русский](#Russian)
+**English** | [Русский](#russian)
 
 # Test Plan — Kenshi Stealth Mechanics
 
@@ -18,7 +18,7 @@ The project aims to produce repeatable observations, test cases, evidence and a 
 Community-maintained Kenshi reference pages describe the following as related to stealth or detection:
 
 - distance, lighting and cover;
-- carried weight, armour/equipment and wounds;
+- carried weight, armor/equipment and wounds;
 - player skill, movement, enemy vision range and line of sight;
 - differences between visual detection and hearing.
 
@@ -91,7 +91,7 @@ For each condition, record:
 
 ### Phase 2 — Detection by sound
 
-Keep the player outside the NPC's direct line of sight. Compare movement conditions and record NPC reactions. Before linking a reaction to sound, check other possible causes: sight, scripted behaviour, patrol changes and other factors.
+Keep the player outside the NPC's direct line of sight. Compare movement conditions and record NPC reactions. Before linking a reaction to sound, check other possible causes: sight, scripted behavior, patrol changes and other factors.
 
 Use standing still as the baseline. Compare walking with stealth mode on and off, and add running if conditions remain comparable. Compare open and closed doors while keeping line of sight blocked.
 
@@ -107,7 +107,7 @@ Repeat selected scenarios in clear weather, rain, dust storms or other available
 
 - Compare observations between controlled conditions.
 - Separate confirmed observations from hypotheses and unexplained variation.
-- Report repeatable bugs only when there is enough evidence for the expected behaviour. Check other possible causes first.
+- Report repeatable bugs only when there is enough evidence for the expected behavior. Check other possible causes first.
 - Document limitations, untested combinations and follow-up questions.
 
 ## 5. Test design and controls
@@ -142,7 +142,7 @@ Do not invent exact distances. First check if the game has a reliable way to mea
 Record two separate categories:
 
 1. **UI signal:** stealth eye state, directional arrow and any light indicator.
-2. **NPC behaviour:** visible turn/attention, dialogue, alert, pursuit, attack or other reproducible reaction.
+2. **NPC behavior:** visible turn/attention, dialogue, alert, pursuit, attack or other reproducible reaction.
 
 Record the timing and order of indicator changes. A UI change alone cannot establish which NPC detected the character or what triggered detection. If the NPC does not attack, it may still have noticed the character.
 
@@ -180,7 +180,7 @@ Run P2 cases as conditions permit.
 | The stealth skill levels up during testing | Check the displayed level before and after every test series; use a save copy for controlled levels |
 | Distance cannot be measured precisely | Use repeatable landmarks; record the measurement method and uncertainty |
 | NPC draw distance obscures position or facing | Record when position or facing cannot be established reliably |
-| UI state is mistaken for actual NPC detection | Record UI and NPC behaviour separately |
+| UI state is mistaken for actual NPC detection | Record UI and NPC behavior separately |
 | The cause of an NPC reaction is unclear | Check possible causes and document which ones remain hypotheses |
 | A single random outcome is mistaken for a rule | Repeat trials and report the sample size |
 | Time of day or weather changes during a trial | Record starting and ending conditions and repeat the trial if needed |
@@ -205,14 +205,14 @@ Use the following statuses:
 
 - **IN PROGRESS** — execution started and has yet to finish.
 
-- **PASS** — observed behaviour matches the documented expected result under the stated conditions.
+- **PASS** — observed behavior matches the documented expected result under the stated conditions.
 - **FAIL** — the actual result differs from the documented, justified expected result.
 - **BLOCKED** — the test cannot be completed because a precondition or required tool is not available.
 - **NOT RUN** — the test has not been run.
 - **INCONCLUSIVE** — observations vary or available evidence is not enough to determine the result.
 - **COMPLETED** — the research scenario was completed without a PASS/FAIL evaluation.
 
-Use PASS or FAIL when the expected behaviour has a documented basis. Use COMPLETED or INCONCLUSIVE for exploratory scenarios with an open outcome.
+Use PASS or FAIL when the expected behavior has a documented basis. Mark an exploratory case COMPLETED when execution is complete. Record INCONCLUSIVE as the result when the evidence does not settle the question.
 
 If a result differs from a wiki description or an untested hypothesis, record it as an observation or an inconclusive result first. Do not automatically report it as a bug.
 
@@ -563,7 +563,7 @@ If a result differs from a wiki description or an untested hypothesis, record it
 
 Статусы PASS и FAIL используются для тест-кейсов с определённым и обоснованным ожидаемым результатом.
 
-Для исследовательских сценариев, в которых ожидаемое поведение заранее неизвестно, используется статус COMPLETED или INCONCLUSIVE.
+Для завершённого исследовательского сценария используется статус COMPLETED. Если данных недостаточно для вывода, отдельно указывается результат INCONCLUSIVE.
 
 Отклонение от непроверенной гипотезы или описания в справочных материалах не является достаточным основанием для регистрации дефекта.
 

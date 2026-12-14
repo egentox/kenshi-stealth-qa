@@ -27,31 +27,32 @@
 - **NPC type**: Guards
 - **NPC faction**: Shek Kingdom
 - **Number of NPCs**: 5
-- **NPC behaviour**: Guarding the gate
+- **NPC behavior**: Guarding the gate
 - **NPC facing direction**: Facing the player character
 - **Time of day**: 17:45
 - **Weather**: Dust storm
 - **Lighting**: Daylight
 - **Line of sight**: No visible obstacles
-- **Starting position**: [Start position](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_start_position.png)
+- **Starting position**: [Start position](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_start_position.jpg)
 - **Character movement**: Stationary
 - **Game speed**: 1x (Normal)
 
 ## 4. Actual result
 
 - **Stealth mode**: Enabled
-- **Stealth indicator colour**: Blue
+- **Stealth indicator color**: Blue
 - **NPC reaction**: No visible reaction
 
 ## 5. Evidence
 
-- [Location overview](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_location_overview.png)
-- [Start position](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_start_position.png)
+- [Location overview](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_location_overview.jpg)
+- [Start position](../evidence/screenshots/KS-STEALTH-001/KS-STEALTH-001_start_position.jpg)
 
-## 6. Notes
+## 6. Execution note
+
+This report documents the stationary baseline. It does not contain a separate moving baseline or a record of five repeats. Later movement observations are documented in [KS-STEALTH-002](KS-STEALTH-002.md).
 
 ## 7. Conclusion
 
 - The baseline conditions were recorded successfully.
-- The stealth indicator was blue, and no NPCs reacted to the player character.
-- NPC reaction was observed.
+- The stealth indicator was blue. No visible NPC reaction was observed.

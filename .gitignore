@@ -2,3 +2,11 @@
 .vscode/
 .idea/
 .DS_Store
+/AGENTS.md
+/PROJECT_STATUS.md
+/.codex/
+/.ai/
+/notes/
+Thumbs.db
+Desktop.ini
+*.tmp
